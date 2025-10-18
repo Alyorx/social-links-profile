@@ -1,0 +1,120 @@
+
+*,
+*::after,
+*::before{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+
+:root{
+  --GrN: hsl(75, 94%, 57%);
+  --WhT: hsl(0, 0%, 100%);
+  --GrY7: hsl(0, 0%, 20%);
+  --GrY8: hsl(0, 0%, 12%);
+  --GrY9: hsl(0, 0%, 8%);
+  --fntsze: 1.4rem;
+}
+
+@font-face {
+  font-family: 'Inter-Bold'; 
+  src: url('assets/fonts/static/Inter-Bold.ttf');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter-Regular'; 
+  src: url('assets/fonts/static/Inter-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter-SemiBold'; 
+  src: url('assets/fonts/static/Inter-SemiBold.ttf');
+  font-weight: 600;
+  font-style: normal;
+}
+
+
+body{
+  height: 100vh;
+  height: 100dvh;
+  background-color: var(--GrY9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3rem;
+}
+
+.main__container{
+  background-color: var(--GrY8);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 3rem;
+  border-radius: 3%;
+  max-width: 36rem;
+  width: 100%; 
+}
+
+#main__photo{
+  border-radius: 50%;
+  width: 8rem;
+  height: auto;
+}
+
+.name{
+  font-family: 'Inter-SemiBold';
+  color: var(--WhT);
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 2.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.residence{
+  font-family: 'Inter-SemiBold';
+  color: var(--GrN);
+  text-align: center;
+  margin: 0.5rem 0rem 1rem 0rem;
+  font-size: 1.5rem;
+}
+
+.description{
+  font-family: 'Inter-Regular';
+  color: var(--WhT);
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.4rem;
+  margin-bottom: 2.5rem;
+}
+
+.main__container__links{
+  display: grid;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.links{
+  font-family: 'Inter-SemiBold';
+  color: var(--WhT);
+  background-color: var(--GrY7);
+  border-radius: 8%;
+  text-align: center;
+  padding: 1.7rem 10rem;
+  font-size: 1.5rem;
+  width: 100%;
+}
+
+.links:hover{
+  background-color: var(--GrN);
+  color: black;
+}
+
+
+
